@@ -1,10 +1,10 @@
 ---
 version: '1'
-website_url: http://nobullshitgrief.com
+website_url: https://cassiemarie.is-not.cool
 media_path: ''
 ssg_framework: other
 frontmatter_format: yaml
-sitemap_url: http://nobullshitgrief.com/sitemap.xml
+sitemap_url: https://cassiemarie.is-not.cool/sitemap.xml
 publishing_mode: direct_publish
 i18n:
   enabled: true

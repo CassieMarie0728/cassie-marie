@@ -8,7 +8,7 @@
 
 Welcome to the code cave behind **No Bullshit Grief** — the digital home of grief without glitter, platitudes, fake healing timelines, or emotionally constipated “stay strong” nonsense.
 
-This project powers the online presence for **nobullshitgrief.com**, a raw, darkly funny, brutally honest grief platform built for the people who are tired of being handed inspirational refrigerator magnets while their entire life is on fire.
+This project powers the online presence for **cassiemarie.is-not.cool**, a raw, darkly funny, brutally honest grief platform built for the people who are tired of being handed inspirational refrigerator magnets while their entire life is on fire.
 
 This isn’t a soft little wellness site.
 This is grief with teeth.
@@ -95,7 +95,7 @@ Author, designer, grief-slinging chaos architect, and the human behind the profa
 
 Main brand/site universe:
 
-- `nobullshitgrief.com`
+- `cassiemarie.is-not.cool`
 - `cassandracrossno.com`
 
 Flagship book:
