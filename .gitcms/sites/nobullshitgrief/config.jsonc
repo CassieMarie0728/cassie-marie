@@ -25,7 +25,7 @@
   },
   "ssg_framework": "jekyll",
   "frontmatter_format": "yaml",
-  "sitemap_url": "http://nobullshitgrief.com/sitemap.xml",
+  "sitemap_url": "https://cassiemarie.is-not.cool/sitemap.xml",
   "publishing_mode": "editorial_workflow",
   "collections": [
     {

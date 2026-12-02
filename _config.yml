@@ -11,3 +11,5 @@ collections:
 plugins:
 - jekyll-seo-tag
 - jekyll-sitemap
+url: "https://cassiemarie.is-not.cool"
+baseurl: ""
