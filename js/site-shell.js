@@ -7,7 +7,7 @@
   if (logo) {
     setText(logo, cfg.siteName || 'THE AFTERMATH DIARIES');
     logo.setAttribute('aria-label', cfg.ariaHome || 'THE AFTERMATH DIARIES — HOME');
-    logo.setAttribute('href', '/');
+    logo.setAttribute('href', '/cassie-marie/');
   }
 
   var mainNav = document.querySelector('.site-nav ul');
@@ -35,7 +35,7 @@
           a.setAttribute('aria-label', item.label);
         }
       });
-      if ((a.getAttribute('href') || '').indexOf('/rss.xml') !== -1) {
+      if ((a.getAttribute('href') || '').indexOf('/cassie-marie/rss.xml') !== -1) {
         a.textContent = 'RSS FEED';
         a.setAttribute('aria-label', 'RSS FEED');
       }
@@ -63,7 +63,6 @@
   document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]').forEach(function (m) {
     if (m.content) m.content = m.content.toUpperCase();
   });
-}
 
   // runtime consistency pass
   document.querySelectorAll('.btn, .tag, .category-chip, .section-label, .post-navigation .nav-title').forEach(function (el) {

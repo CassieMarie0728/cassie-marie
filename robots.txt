@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cassiemarie.is-not.cool/sitemap.xml
+Sitemap: https://cassiemarie0728.github.io/cassie-marie/sitemap.xml

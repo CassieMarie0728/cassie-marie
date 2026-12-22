@@ -2,19 +2,19 @@ window.SITE_CONFIG = {
   siteName: "THE AFTERMATH DIARIES",
   ariaHome: "THE AFTERMATH DIARIES — HOME",
   nav: [
-    { href: "/start-here/", label: "START HERE" },
-    { href: "/about-the-broad/", label: "ABOUT THE BROAD" },
-    { href: "/the-aftermath-diaries/", label: "THE AFTERMATH DIARIES" },
-    { href: "/survival-shit/", label: "SURVIVAL SHIT" },
-    { href: "/holler-at-me/", label: "HOLLER AT ME" }
+    { href: "/cassie-marie/start-here/", label: "START HERE" },
+    { href: "/cassie-marie/about-the-broad/", label: "ABOUT THE BROAD" },
+    { href: "/cassie-marie/the-aftermath-diaries/", label: "THE AFTERMATH DIARIES" },
+    { href: "/cassie-marie/survival-shit/", label: "SURVIVAL SHIT" },
+    { href: "/cassie-marie/holler-at-me/", label: "HOLLER AT ME" }
   ],
   footerLegal: [
-    { href: "/legal-shit/", label: "LEGAL SHIT" },
-    { href: "/privacy-stuff/", label: "PRIVACY STUFF" },
-    { href: "/the-rules/", label: "THE RULES" },
-    { href: "/cookie-shit/", label: "COOKIE SHIT" },
-    { href: "/money-stuff/", label: "MONEY STUFF" },
-    { href: "/everybody-gets-in/", label: "EVERYBODY GETS IN" }
+    { href: "/cassie-marie/legal-shit/", label: "LEGAL SHIT" },
+    { href: "/cassie-marie/privacy-stuff/", label: "PRIVACY STUFF" },
+    { href: "/cassie-marie/the-rules/", label: "THE RULES" },
+    { href: "/cassie-marie/cookie-shit/", label: "COOKIE SHIT" },
+    { href: "/cassie-marie/money-stuff/", label: "MONEY STUFF" },
+    { href: "/cassie-marie/everybody-gets-in/", label: "EVERYBODY GETS IN" }
   ],
   social: [
     { match: "instagram", label: "INSTAGRAM" },

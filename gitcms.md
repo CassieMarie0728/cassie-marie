@@ -1,10 +1,10 @@
 ---
 version: '1'
-website_url: https://cassiemarie.is-not.cool
+website_url: https://cassiemarie0728.github.io/cassie-marie
 media_path: ''
 ssg_framework: other
 frontmatter_format: yaml
-sitemap_url: https://cassiemarie.is-not.cool/sitemap.xml
+sitemap_url: https://cassiemarie0728.github.io/cassie-marie/sitemap.xml
 publishing_mode: direct_publish
 i18n:
   enabled: true
