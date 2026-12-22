@@ -12,4 +12,4 @@ plugins:
 - jekyll-seo-tag
 - jekyll-sitemap
 url: https://cassiemarie0728.github.io
-baseurl: /cassie-marie
+baseurl: "/cassie-marie"
